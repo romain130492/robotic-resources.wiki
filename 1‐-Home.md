@@ -7,6 +7,10 @@
 
 - [2. Kinematics](https://github.com/romain130492/robotic-resources/wiki/3%E2%80%90-Kinematic)
 
+- [3. Making visual robot modesl](https://github.com/romain130492/robotic-resources/wiki/Making-Visual-robot-models)
+
+- [4]
+
 
 
 
