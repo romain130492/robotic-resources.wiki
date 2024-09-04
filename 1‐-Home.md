@@ -5,7 +5,9 @@
 
 - [1. Ros2 / Rviz2 / Gazebo](https://github.com/romain130492/robotic-resources/wiki/Ros2,-Gazebo-Rviz2)
 
-- 
+- [2. Kinematics](https://github.com/romain130492/robotic-resources/wiki/3%E2%80%90-Kinematic)
+
+
 
 
 
