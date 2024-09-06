@@ -10,3 +10,12 @@
 - [3. Making visual robot modesl](https://github.com/romain130492/robotic-resources/wiki/Making-Visual-robot-models)
 
 - [4. Vision & Robotic](https://github.com/romain130492/robotic-resources/wiki/4%E2%80%90-Vision-&-robotic)
+
+
+
+
+
+
+#### YT channels
+
+* https://www.youtube.com/@coolrobotics
