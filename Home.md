@@ -20,4 +20,8 @@
 
 * https://www.youtube.com/@coolrobotics
 
+#### Other resources
+
 * https://github.com/joshnewans/robotics_resources?tab=readme-ov-file
+
+* discord: https://discord.com/channels/677865888111656960/709816999823540319
