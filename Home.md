@@ -19,3 +19,5 @@
 #### YT channels
 
 * https://www.youtube.com/@coolrobotics
+
+* https://github.com/joshnewans/robotics_resources?tab=readme-ov-file
