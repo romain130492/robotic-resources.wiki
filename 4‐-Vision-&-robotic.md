@@ -5,3 +5,8 @@
 
 
 - [How do we add LIDAR to a ROS robot?](https://www.youtube.com/watch?v=eJZXRncGaGM&list=PLunhqkrRNRhYAffV8JDiFOatQXuU-NnxT&index=8)
+
+
+### Mapping
+
+- [Easy SLAM with ROS using slam_toolbox](https://www.youtube.com/watch?v=ZaiA3hWaRzE)
