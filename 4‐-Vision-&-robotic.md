@@ -10,3 +10,4 @@
 ### Mapping
 
 - [Easy SLAM with ROS using slam_toolbox](https://www.youtube.com/watch?v=ZaiA3hWaRzE)
+  - [Making robot navigation easy with Nav2 and ROS](https://www.youtube.com/watch?v=jkoGkAd0GYk)
